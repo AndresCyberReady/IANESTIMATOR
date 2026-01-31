@@ -1,0 +1,263 @@
+{
+  "lastUpdated": "2026-01-30",
+  "defaultLaborRatePerHour": 65.00,
+  "defaultWasteFactorPercent": 12.0,
+  "defaultTaxRate": 0.0825,
+  "materials": [
+    {
+      "type": "Plywood_Birch",
+      "displayName": "Birch Plywood 3/4\"",
+      "category": "Sheet Goods",
+      "pricePerUnit": 55.00,
+      "unit": "4x8 sheet",
+      "sheetWidth": 48,
+      "sheetHeight": 96,
+      "thickness": 0.75
+    },
+    {
+      "type": "Plywood_Maple",
+      "displayName": "Maple Plywood 3/4\"",
+      "category": "Sheet Goods",
+      "pricePerUnit": 72.00,
+      "unit": "4x8 sheet",
+      "sheetWidth": 48,
+      "sheetHeight": 96,
+      "thickness": 0.75
+    },
+    {
+      "type": "Plywood_Oak",
+      "displayName": "Oak Plywood 3/4\"",
+      "category": "Sheet Goods",
+      "pricePerUnit": 68.00,
+      "unit": "4x8 sheet",
+      "sheetWidth": 48,
+      "sheetHeight": 96,
+      "thickness": 0.75
+    },
+    {
+      "type": "Plywood_Walnut",
+      "displayName": "Walnut Plywood 3/4\"",
+      "category": "Sheet Goods",
+      "pricePerUnit": 125.00,
+      "unit": "4x8 sheet",
+      "sheetWidth": 48,
+      "sheetHeight": 96,
+      "thickness": 0.75
+    },
+    {
+      "type": "Plywood_Cherry",
+      "displayName": "Cherry Plywood 3/4\"",
+      "category": "Sheet Goods",
+      "pricePerUnit": 95.00,
+      "unit": "4x8 sheet",
+      "sheetWidth": 48,
+      "sheetHeight": 96,
+      "thickness": 0.75
+    },
+    {
+      "type": "MDF_Standard",
+      "displayName": "MDF 3/4\"",
+      "category": "Sheet Goods",
+      "pricePerUnit": 42.00,
+      "unit": "4x8 sheet",
+      "sheetWidth": 48,
+      "sheetHeight": 96,
+      "thickness": 0.75
+    },
+    {
+      "type": "MDF_Premium",
+      "displayName": "MDF Premium 3/4\"",
+      "category": "Sheet Goods",
+      "pricePerUnit": 55.00,
+      "unit": "4x8 sheet",
+      "sheetWidth": 48,
+      "sheetHeight": 96,
+      "thickness": 0.75
+    },
+    {
+      "type": "Hardwood_Maple",
+      "displayName": "Solid Maple",
+      "category": "Hardwood",
+      "pricePerUnit": 8.50,
+      "unit": "board foot",
+      "sheetWidth": 0,
+      "sheetHeight": 0,
+      "thickness": 0.75
+    },
+    {
+      "type": "Hardwood_Oak",
+      "displayName": "Solid Oak",
+      "category": "Hardwood",
+      "pricePerUnit": 7.50,
+      "unit": "board foot",
+      "sheetWidth": 0,
+      "sheetHeight": 0,
+      "thickness": 0.75
+    },
+    {
+      "type": "Hardwood_Cherry",
+      "displayName": "Solid Cherry",
+      "category": "Hardwood",
+      "pricePerUnit": 10.50,
+      "unit": "board foot",
+      "sheetWidth": 0,
+      "sheetHeight": 0,
+      "thickness": 0.75
+    },
+    {
+      "type": "Hardwood_Walnut",
+      "displayName": "Solid Walnut",
+      "category": "Hardwood",
+      "pricePerUnit": 14.00,
+      "unit": "board foot",
+      "sheetWidth": 0,
+      "sheetHeight": 0,
+      "thickness": 0.75
+    },
+    {
+      "type": "Hardwood_Alder",
+      "displayName": "Solid Alder",
+      "category": "Hardwood",
+      "pricePerUnit": 6.50,
+      "unit": "board foot",
+      "sheetWidth": 0,
+      "sheetHeight": 0,
+      "thickness": 0.75
+    },
+    {
+      "type": "Hardwood_Poplar",
+      "displayName": "Solid Poplar",
+      "category": "Hardwood",
+      "pricePerUnit": 4.50,
+      "unit": "board foot",
+      "sheetWidth": 0,
+      "sheetHeight": 0,
+      "thickness": 0.75
+    }
+  ],
+  "hardwareItems": [
+    {
+      "type": "Hinge_Concealed_SoftClose",
+      "displayName": "Blum Soft-Close Hinge",
+      "category": "Hinges",
+      "pricePerUnit": 8.50,
+      "unit": "each",
+      "quantityPerDoor": 2,
+      "quantityPerDrawer": 0
+    },
+    {
+      "type": "Hinge_Concealed_Standard",
+      "displayName": "Standard Concealed Hinge",
+      "category": "Hinges",
+      "pricePerUnit": 4.25,
+      "unit": "each",
+      "quantityPerDoor": 2,
+      "quantityPerDrawer": 0
+    },
+    {
+      "type": "Hinge_European",
+      "displayName": "European Cup Hinge",
+      "category": "Hinges",
+      "pricePerUnit": 3.50,
+      "unit": "each",
+      "quantityPerDoor": 2,
+      "quantityPerDrawer": 0
+    },
+    {
+      "type": "DrawerSlide_SoftClose_FullExtension",
+      "displayName": "Soft-Close Full Extension Slides",
+      "category": "Drawer Slides",
+      "pricePerUnit": 32.00,
+      "unit": "pair",
+      "quantityPerDoor": 0,
+      "quantityPerDrawer": 1
+    },
+    {
+      "type": "DrawerSlide_Standard",
+      "displayName": "Standard Ball-Bearing Slides",
+      "category": "Drawer Slides",
+      "pricePerUnit": 18.00,
+      "unit": "pair",
+      "quantityPerDoor": 0,
+      "quantityPerDrawer": 1
+    },
+    {
+      "type": "DrawerSlide_UnderMount",
+      "displayName": "Undermount Soft-Close Slides",
+      "category": "Drawer Slides",
+      "pricePerUnit": 45.00,
+      "unit": "pair",
+      "quantityPerDoor": 0,
+      "quantityPerDrawer": 1
+    },
+    {
+      "type": "Pull_Bar_96mm",
+      "displayName": "Bar Pull 96mm (3-3/4\")",
+      "category": "Pulls",
+      "pricePerUnit": 4.50,
+      "unit": "each",
+      "quantityPerDoor": 1,
+      "quantityPerDrawer": 1
+    },
+    {
+      "type": "Pull_Bar_128mm",
+      "displayName": "Bar Pull 128mm (5\")",
+      "category": "Pulls",
+      "pricePerUnit": 5.25,
+      "unit": "each",
+      "quantityPerDoor": 1,
+      "quantityPerDrawer": 1
+    },
+    {
+      "type": "Pull_Bar_160mm",
+      "displayName": "Bar Pull 160mm (6-1/4\")",
+      "category": "Pulls",
+      "pricePerUnit": 6.00,
+      "unit": "each",
+      "quantityPerDoor": 1,
+      "quantityPerDrawer": 1
+    },
+    {
+      "type": "Pull_Cup",
+      "displayName": "Cup Pull (Bin Pull)",
+      "category": "Pulls",
+      "pricePerUnit": 7.50,
+      "unit": "each",
+      "quantityPerDoor": 1,
+      "quantityPerDrawer": 1
+    },
+    {
+      "type": "Knob_Round",
+      "displayName": "Round Knob 1-1/4\"",
+      "category": "Knobs",
+      "pricePerUnit": 3.25,
+      "unit": "each",
+      "quantityPerDoor": 1,
+      "quantityPerDrawer": 1
+    },
+    {
+      "type": "Knob_Square",
+      "displayName": "Square Knob 1\"",
+      "category": "Knobs",
+      "pricePerUnit": 4.00,
+      "unit": "each",
+      "quantityPerDoor": 1,
+      "quantityPerDrawer": 1
+    }
+  ],
+  "finishPricesPerSquareFoot": {
+    "Unfinished": 0.00,
+    "Paint_Standard": 3.50,
+    "Paint_Premium": 5.50,
+    "Stain_Standard": 4.00,
+    "Stain_Custom": 6.00,
+    "Lacquer_Clear": 5.00,
+    "Lacquer_Tinted": 6.50
+  },
+  "doorStyleMultipliers": {
+    "FlatPanel": 1.0,
+    "Shaker": 1.15,
+    "RaisedPanel": 1.30,
+    "Glass": 1.50
+  }
+}
